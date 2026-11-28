@@ -1,5 +1,5 @@
 # EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date :11-10-25
+## Date :11-10-26
 ##NAME:RAKSHANA A
 
 ## AIM: 
@@ -106,8 +106,10 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 Output:
-<img width="1052" height="743" alt="image" src="https://github.com/user-attachments/assets/9b69db63-8d7a-453e-ae01-514baa4bae0d" />
-[github-com-arakshana-EX-No--2-2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING-g....pdf](https://github.com/user-attachments/files/35008727/github-com-arakshana-EX-No--2-2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING-g.pdf)
+<img width="1600" height="644" alt="WhatsApp Image 2026-11-28 at 9 00 58 PM" src="https://github.com/user-attachments/assets/19062480-df62-4212-a439-adf927f64cb0" />
+[Hosika_26013981-2 (1).pdf](https://github.com/user-attachments/files/35551191/Hosika_26013981-2.1.pdf)
+
+
 
 
 ## RESULT: 
